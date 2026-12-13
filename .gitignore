@@ -1,0 +1,8 @@
+# Local build and scratch output
+/work/
+
+# macOS
+.DS_Store
+
+# Java build output
+HydroTrack/out/
